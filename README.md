@@ -21,6 +21,6 @@ Nesse cenário o teste: faz o login; confere se o login foi realizado com sucess
 4. Rode os testes do desafio: `npm test -- --grep "@desafio"`   (Esperado: 2 passed)
 5. Veja o relatório: `npm run report`
 
-- Para ver o navegador abrindo: `npm run test:headed`
+- Para ver o navegador abrindo: `npm run test:headed -- --grep "@desafio"`
 - Para rodar todos os testes: `npm test`
 - Caso a mensagem "Muitas tentativas de login" apareça, espere 1 minuto e rode de novo: é um limite do site
